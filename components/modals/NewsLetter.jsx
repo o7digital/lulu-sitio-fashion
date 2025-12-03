@@ -45,7 +45,7 @@ export default function NewsLetter() {
                   height={550}
                   style={{ height: "fit-content" }}
                   loading="lazy"
-                  src="/assets/images/newsletter-popup.jpg"
+                  src="/hero/gemini1.png"
                   className="h-100 w-100 object-fit-cover d-block"
                   alt="image"
                 />

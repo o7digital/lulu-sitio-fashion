@@ -142,26 +142,20 @@ export const slides5 = [
 export const slides6 = [
   {
     id: 1,
-    bgColor: "#f5e6e0",
-    imgSrc: "/assets/images/home/demo5/slider1.jpg",
+    bgColor: "#ffffff",
+    imgSrc: "/hero/chatgpt1.png",
     title: "Better Things In a Better Way",
   },
   {
     id: 2,
-    bgColor: "#f5e6e0",
-    imgSrc: "/assets/images/home/demo5/slider1.jpg",
+    bgColor: "#ffffff",
+    imgSrc: "/hero/chatgpt2.png",
     title: "Better Things In a Better Way",
   },
   {
     id: 3,
-    bgColor: "#f5e6e0",
-    imgSrc: "/assets/images/home/demo5/slider1.jpg",
-    title: "Better Things In a Better Way",
-  },
-  {
-    id: 4,
-    bgColor: "#f5e6e0",
-    imgSrc: "/assets/images/home/demo5/slider1.jpg",
+    bgColor: "#ffffff",
+    imgSrc: "/hero/chatgpt3.png",
     title: "Better Things In a Better Way",
   },
 ];
